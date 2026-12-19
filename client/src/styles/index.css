@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #080808;
+  --color-charcoal: #1c1a17;
+  --color-charcoal-deep: #11100e;
+  --color-espresso: #1c1a17;
+  --color-champagne: #f2ebdd;
+  --color-champagne-muted: #a89f91;
+  --color-gold: #c6a15b;
+  --color-gold-bright: #d9b878;
+  --color-bronze: #8a6d3b;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #080808;
+    color: #f2ebdd;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #080808;
+    color: #f2ebdd;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #080808;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #27221b;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+  }
+}
+
+.luxury-grain {
+  background-image: radial-gradient(rgba(242, 235, 221, 0.035) 1px, transparent 0);
+  background-size: 26px 26px;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #f2ebdd 0%, #c6a15b 55%, #8a6d3b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /shop
+Allow: /collection
+Allow: /product/
+Allow: /maison
+Allow: /contact
+Disallow: /admin
+Disallow: /checkout
+Disallow: /cart
+Disallow: /bag
+Disallow: /wishlist
+Disallow: /account
+
+Sitemap: https://richkidd.in/sitemap.xml
